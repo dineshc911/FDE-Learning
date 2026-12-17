@@ -1,0 +1,7 @@
+method,retrieval,chunks,dimensions,hit_at_1,hit_at_3,mrr,dense_vector_bytes,queries
+fixed,dense,600,128,0.6667,0.6667,0.6912,307200,30
+fixed,bm25,600,,0.6667,0.6667,0.686,,30
+overlap,dense,600,128,0.6667,0.6667,0.6952,307200,30
+overlap,bm25,600,,0.6667,0.6667,0.6861,,30
+semantic,dense,800,128,0.6667,0.6667,0.6864,409600,30
+semantic,bm25,800,,0.6667,0.6667,0.6819,,30

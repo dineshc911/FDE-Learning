@@ -1,0 +1,152 @@
+[
+  {
+    "question": "At the Madurai office, what is the password renewal interval under Password rotation?",
+    "page": 3,
+    "evidence": "Password renewal interval is 9 days."
+  },
+  {
+    "question": "Which record must staff maintain for Password rotation in Madurai?",
+    "page": 3,
+    "evidence": "Madurai credential audit log must include"
+  },
+  {
+    "question": "At the Erode office, what is the incident reporting deadline under Incident reporting?",
+    "page": 16,
+    "evidence": "Incident reporting deadline is 20 hours."
+  },
+  {
+    "question": "At the Vellore office, what is the expense submission deadline under Expense reimbursement?",
+    "page": 29,
+    "evidence": "Expense submission deadline is 31 days."
+  },
+  {
+    "question": "Which record must staff maintain for Expense reimbursement in Vellore?",
+    "page": 29,
+    "evidence": "Vellore expense ledger must include"
+  },
+  {
+    "question": "At the Coimbatore office, what is the record retention period under Data retention?",
+    "page": 32,
+    "evidence": "Record retention period is 22 months."
+  },
+  {
+    "question": "At the Trichy office, what is the backup verification interval under Backup recovery?",
+    "page": 45,
+    "evidence": "Backup verification interval is 33 days."
+  },
+  {
+    "question": "Which record must staff maintain for Backup recovery in Trichy?",
+    "page": 45,
+    "evidence": "Trichy restore test log must include"
+  },
+  {
+    "question": "At the Karur office, what is the vendor review deadline under Vendor onboarding?",
+    "page": 58,
+    "evidence": "Vendor review deadline is 19 days."
+  },
+  {
+    "question": "At the Chennai office, what is the remote session timeout under Remote access?",
+    "page": 61,
+    "evidence": "Remote session timeout is 10 minutes."
+  },
+  {
+    "question": "Which record must staff maintain for Remote access in Chennai?",
+    "page": 61,
+    "evidence": "Chennai access log must include"
+  },
+  {
+    "question": "At the Salem office, what is the leave request notice period under Leave requests?",
+    "page": 74,
+    "evidence": "Leave request notice period is 21 days."
+  },
+  {
+    "question": "At the Hosur office, what is the equipment inspection interval under Equipment inspection?",
+    "page": 87,
+    "evidence": "Equipment inspection interval is 32 days."
+  },
+  {
+    "question": "Which record must staff maintain for Equipment inspection in Hosur?",
+    "page": 87,
+    "evidence": "Hosur inspection checklist must include"
+  },
+  {
+    "question": "At the Tirunelveli office, what is the complaint response deadline under Customer complaints?",
+    "page": 100,
+    "evidence": "Complaint response deadline is 43 hours."
+  },
+  {
+    "question": "At the Madurai office, what is the patch installation deadline under Security patches?",
+    "page": 103,
+    "evidence": "Patch installation deadline is 9 days."
+  },
+  {
+    "question": "Which record must staff maintain for Security patches in Madurai?",
+    "page": 103,
+    "evidence": "Madurai patch inventory must include"
+  },
+  {
+    "question": "At the Erode office, what is the travel approval lead time under Travel approval?",
+    "page": 116,
+    "evidence": "Travel approval lead time is 20 days."
+  },
+  {
+    "question": "At the Vellore office, what is the access review interval under Access reviews?",
+    "page": 129,
+    "evidence": "Access review interval is 31 days."
+  },
+  {
+    "question": "Which record must staff maintain for Access reviews in Vellore?",
+    "page": 129,
+    "evidence": "Vellore access review log must include"
+  },
+  {
+    "question": "At the Coimbatore office, what is the inventory count interval under Inventory checks?",
+    "page": 132,
+    "evidence": "Inventory count interval is 22 days."
+  },
+  {
+    "question": "At the Trichy office, what is the training renewal interval under Training renewal?",
+    "page": 145,
+    "evidence": "Training renewal interval is 33 months."
+  },
+  {
+    "question": "Which record must staff maintain for Training renewal in Trichy?",
+    "page": 145,
+    "evidence": "Trichy training register must include"
+  },
+  {
+    "question": "At the Karur office, what is the contract review deadline under Contract review?",
+    "page": 158,
+    "evidence": "Contract review deadline is 19 days."
+  },
+  {
+    "question": "At the Chennai office, what is the waste collection interval under Waste disposal?",
+    "page": 161,
+    "evidence": "Waste collection interval is 10 days."
+  },
+  {
+    "question": "Which record must staff maintain for Waste disposal in Chennai?",
+    "page": 161,
+    "evidence": "Chennai disposal manifest must include"
+  },
+  {
+    "question": "At the Salem office, what is the change review notice period under Change management?",
+    "page": 174,
+    "evidence": "Change review notice period is 21 hours."
+  },
+  {
+    "question": "At the Hosur office, what is the privacy request response deadline under Privacy requests?",
+    "page": 187,
+    "evidence": "Privacy request response deadline is 32 days."
+  },
+  {
+    "question": "Which record must staff maintain for Privacy requests in Hosur?",
+    "page": 187,
+    "evidence": "Hosur privacy request register must include"
+  },
+  {
+    "question": "At the Tirunelveli office, what is the fire drill interval under Fire drills?",
+    "page": 200,
+    "evidence": "Fire drill interval is 43 months."
+  }
+]
